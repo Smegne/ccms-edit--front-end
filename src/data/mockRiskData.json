@@ -1,0 +1,40 @@
+{
+  "department_risk": [
+    {
+      "student_id": "BDU1502030",
+      "first_name": "Alice",
+      "father_name": "Wilson",
+      "department": "Computer Science",
+      "cause": "Overdue Books - 3 books not returned",
+      "added_by": "Abebe Tesfaye (Library)",
+      "added_on": "2023-10-01"
+    },
+    {
+      "student_id": "BDU/CS/003/16",
+      "first_name": "David",
+      "father_name": "Lewe",
+      "department": "Computer Science",
+      "cause": "Damaged Equipment - Lab computer monitor",
+      "added_by": "Almaz Getachew (Sports)",
+      "added_on": "2023-10-02"
+    },
+    {
+      "student_id": "BDU/IT/001/16",
+      "first_name": "Selam",
+      "father_name": "Tesfaye",
+      "department": "Information Technology",
+      "cause": "Pending Lab Fee Payment",
+      "added_by": "Bereket Hailu (Dormitory)",
+      "added_on": "2023-10-03"
+    },
+    {
+      "student_id": "BDU/IT/002/16",
+      "first_name": "Bereket",
+      "father_name": "Desta",
+      "department": "Information Technology",
+      "cause": "Pending Lab Fee Payment",
+      "added_by": "Eden Tesfaye (Registrar)",
+      "added_on": "2023-10-04"
+    }
+  ]
+}

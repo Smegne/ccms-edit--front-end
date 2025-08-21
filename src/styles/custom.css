@@ -1,0 +1,39 @@
+/* Tailwind directives removed. 
+  Use this file for custom CSS, and import the compiled Tailwind CSS instead. */
+.clearanceDashboard,.modernClearanceForm,.admin-deparment{
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: 500;
+   font-size: 25px;
+
+}
+
+  #CCMSLOGINPAGE{
+   min-height: 100vh;
+   background-color: '#fof4f8';
+   box-shadow: 0 0 10px 20px #2A9DD5;
+
+}
+
+#loginfirst{
+   max-width: 400px;
+   width: 100%;
+   border:dashed 10px #2A9DD5;
+
+}
+
+@media(max-width:768px){
+   .clearanceRequest{
+
+      width: 100%;
+      background-color: red;
+
+}
+
+.clearanceDashboard{
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: 500;
+   font-size: 20px;
+
+}
+
+}

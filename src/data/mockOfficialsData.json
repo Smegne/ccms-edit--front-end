@@ -1,0 +1,69 @@
+{
+  "staff_official": [
+    {
+      "official_id": "OFF001",
+      "first_name": "Abebe",
+      "last_name": "Tesfaye",
+      "profession": "Librarian",
+      "education": "Bachelor's in Library Science",
+      "assigned_department": "Library",
+      "role": "department_official",
+      "email": "SMEGNDESTEW53@GMAIL.COM",
+      "phone": "+251911234567",
+      "username": "abebe.library",
+      "password": "library123"
+    },
+    {
+      "official_id": "OFF002",
+      "first_name": "Almaz",
+      "last_name": "Getachew",
+      "profession": "Sports Coordinator",
+      "education": "Bachelor's in Physical Education",
+      "assigned_department": "Sports",
+      "role": "department_official",
+      "email": "smegn@gmail.com",
+      "phone": "+251912345678",
+      "username": "almaz.sports",
+      "password": "sports123"
+    },
+    {
+      "official_id": "OFF003",
+      "first_name": "Bereket",
+      "last_name": "Hailu",
+      "profession": "Dormitory Manager",
+      "education": "Bachelor's in Hospitality Management",
+      "assigned_department": "Dormitory",
+      "role": "department_official",
+      "email": "smegn@gmail.com",
+      "phone": "+251913456789",
+      "username": "bereket.dorm",
+      "password": "dorm123"
+    },
+    {
+      "official_id": "OFF004",
+      "first_name": "Eden",
+      "last_name": "Tesfaye",
+      "profession": "Registrar",
+      "education": "Bachelor's in Education Administration",
+      "assigned_department": "Registrar",
+      "role": "department_official",
+      "email": "smegn@gmail.com",
+      "phone": "+251914567890",
+      "username": "eden.registrar",
+      "password": "reg123"
+    },
+    {
+      "official_id": "ADM001",
+      "first_name": "Samuel",
+      "last_name": "Admin",
+      "profession": "System Administrator",
+      "education": "Bachelor's in Computer Science",
+      "assigned_department": "Administration",
+      "role": "admin",
+      "email": "smegn@gmail.com",
+      "phone": "+251915678901",
+      "username": "samuel.admin",
+      "password": "admin123"
+    }
+  ]
+}
